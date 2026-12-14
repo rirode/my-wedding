@@ -70,7 +70,7 @@ const CONFIG = {
       { role: "어머니", name: "김기남", bank: "", number: "000-000-000000" }
     ],
     bride: [
-      { role: "신부", name: "안주혜", bank: "농협", number: "352-12-4349-03333" },
+      { role: "신부", name: "안주혜", bank: "농협", number: "352-1243-4903-33" },
       { role: "아버지", name: "안복준", bank: "농협", number: "866-12-327627" },
       { role: "어머니", name: "이연옥", bank: "농협", number: "832-02-006788" }
     ]
