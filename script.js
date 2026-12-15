@@ -751,3 +751,35 @@
     init();
   }
 })();
+
+// ── BGM 제어 ──
+(function () {
+  const audio = document.getElementById('bgmAudio');
+  const toggleBtn = document.getElementById('bgmToggleBtn');
+  const curtainBtn = document.getElementById('curtainBtn');
+
+  if (!audio || !toggleBtn) return;
+
+  audio.volume = 0.4; // 소리 크기 (0.0 ~ 1.0, 은은하게 40% 추천)
+
+  function updateIcon() {
+    toggleBtn.textContent = audio.paused ? '🔇' : '🎵';
+  }
+
+  // '초대장 열기' 버튼을 누를 때 자동으로 BGM 시작
+  if (curtainBtn) {
+    curtainBtn.addEventListener('click', () => {
+      audio.play().then(updateIcon).catch(() => {});
+    });
+  }
+
+  // 우측 상단 버튼으로 언제든 끄고 켜기
+  toggleBtn.addEventListener('click', () => {
+    if (audio.paused) {
+      audio.play().then(updateIcon).catch(() => {});
+    } else {
+      audio.pause();
+      updateIcon();
+    }
+  });
+})();
