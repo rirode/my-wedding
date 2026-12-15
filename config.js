@@ -61,8 +61,11 @@ const CONFIG = {
     kakao: "https://map.kakao.com/?urlX=969363.0000003137&urlY=464705.0000000058&urlLevel=3&itemId=1374996497&q=%ED%97%A4%EB%A6%AC%EC%9B%80%EC%9B%A8%EB%94%A9%ED%99%80&srcid=1374996497&map_type=TYPE_MAP",
     naver: "https://naver.me/GtYdmVub"
   },
-
-  // ── 6. 마음 전하실 곳 ──
+  // ── 6. 주변 먹거리 ──
+  mapLinks: {
+    padlet: "https://padlet.com/euphoria930305/padlet-s026eh1ymvc9p72thglk"
+  },
+  // ── 7. 마음 전하실 곳 ──
   accounts: {
     groom: [
       { role: "신랑", name: "김익재", bank: "카카오뱅크", number: "3333-02-1250207" },
