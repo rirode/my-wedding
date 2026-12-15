@@ -583,6 +583,7 @@
     $('#locationMapImg').src = 'images/location/1.jpg';
     $('#kakaoMapBtn').href = ml.kakao || '#';
     $('#naverMapBtn').href = ml.naver || '#';
+    $('#padletBtn').href = ml.padlet || '#';
 
     $('#copyAddressBtn').addEventListener('click', () => {
       copyToClipboard(w.address, '주소가 복사되었습니다');
